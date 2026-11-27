@@ -41,3 +41,12 @@
 | 33 | [Frontend — основы OWL и виджеты полей](lessons/lesson_33_owl_frontend.md) |
 | 34 | [Качество кода — стиль OCA, pre-commit и CI](lessons/lesson_34_code_quality_ci.md) |
 | 35 | [Миграция модуля между версиями](lessons/lesson_35_migration.md) |
+
+
+## Об уроках
+
+Уроки подготовлены с помощью ИИ (ChatGPT и Claude), проверены и дополнены мной. Код в уроках учебный: перед использованием в реальном модуле его нужно проверять на своей версии Odoo.
+
+## Лицензия
+
+Материалы распространяются по лицензии [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/). Полный текст — в файле [LICENSE](LICENSE). Часть материала основана на [официальной документации Odoo](https://www.odoo.com/documentation/19.0/), которая распространяется по той же лицензии.
