@@ -1,4 +1,4 @@
-# Odoo Learning Notes
+# Odoo 19 Developer Notes: From 1C and Django to Odoo
 
 [Русская версия](README.md)
 
